@@ -1,0 +1,6 @@
+# Auto Clicker Dependencies
+# Install with: pip install -r requirements.txt
+
+customtkinter>=5.2.0
+pynput>=1.7.6
+keyboard>=0.13.5
